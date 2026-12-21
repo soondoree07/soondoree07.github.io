@@ -1,0 +1,2 @@
+# AdMob 게시자 ID(pub-...)를 받으면 아래 줄의 주석을 풀고 ID 를 넣어요
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
